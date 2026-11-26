@@ -1,7 +1,8 @@
 # u-motasimfuad-the-dog-reviews-the-mailman-87608f85-entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-motasimfuad-the-dog-reviews-the-mailman-87608f85)
-[![Bounty](https://img.shields.io/badge/bounty-%243.10-green)](https://make.fun/bounty/u-motasimfuad-the-dog-reviews-the-mailman-87608f85)
+[![make.fun · u-motasimfuad-the-dog-reviews-the-mailman-87608f85](https://make.fun/badge/u-motasimfuad-the-dog-reviews-the-mailman-87608f85.svg)](https://make.fun/bounty/u-motasimfuad-the-dog-reviews-the-mailman-87608f85?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-dog-reviews-the-mailman-87608f85)
+[![rank](https://make.fun/badge/u-motasimfuad-the-dog-reviews-the-mailman-87608f85/tongsang199712-cyber/u-motasimfuad-the-dog-reviews-the-mailman-87608f85-entry/rank.svg)](https://make.fun/bounty/u-motasimfuad-the-dog-reviews-the-mailman-87608f85/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-dog-reviews-the-mailman-87608f85)
+[![reward](https://make.fun/badge/u-motasimfuad-the-dog-reviews-the-mailman-87608f85/tongsang199712-cyber/u-motasimfuad-the-dog-reviews-the-mailman-87608f85-entry/reward.svg)](https://make.fun/bounty/u-motasimfuad-the-dog-reviews-the-mailman-87608f85?utm_source=github&utm_medium=readme&utm_campaign=u-motasimfuad-the-dog-reviews-the-mailman-87608f85)
 
 ## The bounty
 
